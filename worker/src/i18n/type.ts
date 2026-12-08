@@ -1,5 +1,14 @@
 export type LocaleMessages = {
+    InvalidStatisticsRangeMsg: string;
+    InvalidStatisticsGranularityMsg: string;
     InvalidRequestBodyMsg: string
+    MailProcessingDisabledMsg: string
+    MailProcessingNotFoundMsg: string
+    MailProcessingTooLongMsg: string
+    MailProcessingEmptyMsg: string
+    MailProcessingFailedMsg: string
+    InvalidWebhookFilterMsg: string
+    WebhookFilterEvaluationFailedMsg: string
     InvalidMailIdMsg: string
     MailNotFoundMsg: string
     CustomAuthPasswordMsg: string
@@ -19,6 +28,8 @@ export type LocaleMessages = {
     NewAddressDisabledMsg: string
     NewAddressAnonymousDisabledMsg: string
     FailedCreateAddressMsg: string
+    InvalidExpiresAtMsg: string
+    AddressExpiryDisabledMsg: string
     InvalidAddressMsg: string
     InvalidAddressCredentialMsg: string
     UserDeleteEmailDisabledMsg: string
